@@ -1,6 +1,6 @@
 The module is installed in the same way as other WordPress modules involving steps:
 
-1. Set up a Pressbooks installation of Pressbooks.
+1. Set up a Pressbooks installation of WordPress.
 1. Add the dependent plugins.
 1. Install the plugin.
 
