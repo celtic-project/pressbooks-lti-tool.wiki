@@ -1,4 +1,4 @@
-This plugin is an extension of the *LTI Tool* module and so this documentation merely supplements the existing [Administation guide](https://github.com/celtic-project/wordpress-lti/wiki/Administration).
+This plugin is an extension of the *LTI Tool* module and so this documentation merely supplements the existing [Administration guide](https://github.com/celtic-project/wordpress-lti/wiki/Administration).
 
 ## Settings
 
@@ -28,5 +28,6 @@ The following grading rules are supported:
 The configuration of a platform includes the following additional options:
 
 * *Available books* - select all the books which the platform is permitted to access
+* *Interface for selecting content* - select how available content is displayed for selection (choices of *Tree structure* and *Filtered table*)
 * *Hide Pressbooks navigation?* - determine whether to hide the Pressbooks navigation, or not
 * *Grading rule* - select the grading rule to be applied to this platform
