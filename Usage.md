@@ -32,4 +32,8 @@ The two ID values are combined to make the value of a custom parameter named `se
 section=22.5
 ```
 
-Note that some platforms such as Blackboard Learn and Canvas do not allow custom parameters to be specified manually for a link; for such platforms the content-item/deep linking message must be used.
+Note that some platforms do not allow custom parameters to be specified manually for a link.  For such platforms either use the content-item/deep linking message or enable the *Accept custom parameters in launch URL?* option on the Settings page and include the parameter in the message URL; for example:
+
+```
+https://.../?lti-tool&custom_section=22.5
+```
