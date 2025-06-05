@@ -20,7 +20,7 @@ The book ID is the value of the `id` query parameter displayed in the browser's 
 https://.../wp-admin/network/site-info.php?id=22
 ```
 
-The section ID is the value of the `post` query parameter displayed in the browser's navigation bar when editing the section; such `5` from the following example:
+The section ID is the value of the `post` query parameter displayed in the browser's navigation bar when editing the section; such as `5` from the following example:
 
 ```
 https://.../demo2/wp-admin/post.php?post=5&action=edit
